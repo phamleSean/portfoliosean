@@ -124,6 +124,28 @@ const CASE_STUDIES = {
       { label: "Watch 500K+ TikTok Video ↗", url: "https://www.tiktok.com/@chitam.official/video/7610011941729275156" },
       { label: "UPBRAND TOP 1 Website ↗", url: "https://upbrandtop1.com/" }
     ]
+  },
+  milo: {
+    tag: "Marketing Planning Project · UEH-ISB",
+    title: "Nestlé MILO Coffee: Case Study & Consumer Analysis",
+    image: "assets/projects/milo-coffee.jpg",
+    metrics: [
+      { value: "220ml RTD", label: "2026 Product Extension" },
+      { value: "MAM & IDI", label: "Primary Research" },
+      { value: "FMCG", label: "Flavoured Milk & RTD Coffee" }
+    ],
+    challenge:
+      "With Vietnam's 6–14 age group projected to decline ~20.5% (2026–2040), MILO needed to expand into adult/Gen Z coffee-drinking occasions without diluting its long-standing nutritional and sports-linked brand equity.",
+    execution: [
+      "Analyzed Vietnam's Flavoured Milk and RTD Coffee markets, competitive landscape (SWOT, 4Ps, Porter's Five Forces, Positioning Map), and occasion-based beverage trends.",
+      "Conducted primary consumer research (in-depth interviews, Multi-Attribute Model, Customer Journey, and DMU analysis) to uncover how Gen Z perceives MILO Coffee vs. traditional RTD coffee.",
+      "Synthesized strategic takeaways on positioning, perceived value, and functional energy messaging for young adults."
+    ],
+    outcome:
+      "Delivered a structured FMCG brand-extension case study connecting market-level category shifts with primary consumer research.",
+    links: [
+      { label: "View Full Canva Deck ↗", url: "https://www.canva.com/design/DAHdavrXxvo/ugmjj9JxkjPChWG_6dx1Fg/edit" }
+    ]
   }
 };
 
