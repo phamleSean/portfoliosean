@@ -1195,3 +1195,49 @@ document.addEventListener("keydown", (e) => {
     else if (!modal.hidden) closeCaseStudy();
   }
 });
+
+// GA4 custom event tracking for recruiter actions
+(function initPortfolioTracking() {
+  function track(eventName, params) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, params || {});
+    }
+  }
+
+  document.addEventListener("click", (e) => {
+    const qvBtn = e.target.closest("#openQuickView");
+    if (qvBtn) {
+      track("open_quick_view");
+      return;
+    }
+
+    const filterBtn = e.target.closest(".filter-btn");
+    if (filterBtn) {
+      track("filter_projects", { filter: filterBtn.dataset.filter || "all" });
+      return;
+    }
+
+    const caseTrigger = e.target.closest("[data-open-case], .project-card");
+    if (caseTrigger && !e.target.closest("a")) {
+      const key = caseTrigger.getAttribute("data-open-case") || caseTrigger.getAttribute("data-project");
+      if (key) track("open_case_study", { project: key });
+      return;
+    }
+
+    const link = e.target.closest("a[href]");
+    if (link) {
+      const href = link.getAttribute("href") || "";
+      if (href.toLowerCase().includes(".pdf")) {
+        track("download_cv", { file: href });
+      } else if (href.startsWith("mailto:")) {
+        track("contact_email_click");
+      } else if (href.startsWith("http") && !href.includes("phamlesean.github.io")) {
+        track("outbound_link", { label: (link.textContent || "").trim().slice(0, 60), url: href });
+      }
+    }
+
+    if (e.target.closest("#copyEmailBtn")) {
+      track("copy_email");
+    }
+  });
+})();
