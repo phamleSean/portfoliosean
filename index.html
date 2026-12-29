@@ -3,429 +3,689 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phạm Lê Sơn | Consumer Insight &amp; Brand Strategy Portfolio</title>
-  <meta name="description" content="Portfolio of Phạm Lê Sơn, Marketing student at UEH-ISB focusing on Consumer Insight, Brand Strategy, and data-driven creative execution." />
+  <title>Phạm Lê Sơn · Marketing Portfolio</title>
+  <meta name="description" content="Marketing portfolio of Phạm Lê Sơn (UEH-ISB). Agency and academic case studies across consumer research, brand campaigns, Power BI analytics, and short-form content." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2325457a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black, sans-serif' font-weight='900' font-size='32' fill='%23fae0e8'%3ES.%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph & Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://phamlesean.github.io/portfoliosean/" />
+  <meta property="og:title" content="Phạm Lê Sơn · Marketing Portfolio" />
+  <meta property="og:description" content="Final-year Marketing student at UEH-ISB &amp; freelance Marketing Executive at UPBRAND TOP 1 AGENCY. Case studies in research, campaigns, analytics, and content." />
+  <meta property="og:image" content="https://phamlesean.github.io/portfoliosean/assets/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Phạm Lê Sơn · Marketing Portfolio" />
+  <meta name="twitter:description" content="Agency and academic Marketing case studies by Phạm Lê Sơn (UEH-ISB)." />
+  <meta name="twitter:image" content="https://phamlesean.github.io/portfoliosean/assets/og-preview.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="brand-mark">Phạm Lê Sơn<span>.</span> <span class="brand-sub">Portfolio</span></a>
+
+  <header class="site-header is-over-hero" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark">Phạm Lê Sơn<span>.</span></a>
+
       <nav class="nav-links" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#work">Selected Work</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#contact">Contact</a>
+        <a class="roll-link" href="#about"><span>About</span><span aria-hidden="true">About</span></a>
+        <a class="roll-link" href="#work"><span>Selected Work</span><span aria-hidden="true">Selected Work</span></a>
+        <a class="roll-link" href="#capabilities"><span>Skills</span><span aria-hidden="true">Skills</span></a>
+        <a class="roll-link" href="#contact"><span>Contact</span><span aria-hidden="true">Contact</span></a>
       </nav>
+
+      <div class="header-right">
+        <button type="button" class="nav-qv-btn" id="openQuickView">
+          <span class="nav-qv-dot" aria-hidden="true"></span>
+          <span>Quick View</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M3.5 6h13M3.5 10h13M3.5 14h13" />
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+    <a href="#about"><span>About</span><span aria-hidden="true">→</span></a>
+    <a href="#work"><span>Selected Work</span><span aria-hidden="true">→</span></a>
+    <a href="#capabilities"><span>Skills &amp; toolkit</span><span aria-hidden="true">→</span></a>
+    <a href="#contact"><span>Contact</span><span aria-hidden="true">→</span></a>
+    <a class="mobile-nav-cv" href="assets/Pham-Le-Son-Marketing-Intern-CV.pdf" target="_blank" rel="noopener noreferrer">
+      <span>Resume / CV (PDF)</span><span aria-hidden="true">↗</span>
+    </a>
+  </nav>
+
   <main>
-    <!-- Hero -->
-    <section id="top" class="hero full-section container reveal">
-      <span class="section-kicker hero-kicker" data-i18n="hero.kicker">Marketing Portfolio</span>
-      <h1 class="hero-title" data-i18n-html="hero.title">
-        Consumer Insight &amp; <br />
-        <em>Brand Strategy</em>, backed by data.
-      </h1>
-      <p class="hero-subtitle" data-i18n-html="hero.subtitle">
-        I’m <strong>Phạm Lê Sơn</strong>, a third-year Marketing student at UEH-ISB. I combine qualitative consumer understanding, structured strategy, and hands-on analytics to build work that resonates with people and drives measurable results.
-      </p>
-      <div class="hero-cta">
-        <a href="#work" class="btn btn-primary" data-i18n="hero.ctaWork">Explore Case Studies</a>
-        <a href="#about" class="btn btn-ghost" data-i18n="hero.ctaAbout">My Story</a>
-      </div>
+    <!-- Hero (Risograph Pọrtfoliô + Live Cursor-Tracking Character) -->
+    <section id="top" class="riso-hero">
+      <div class="riso-vignette" aria-hidden="true"></div>
+      <div class="riso-grain" aria-hidden="true"></div>
 
-      <div class="credentials-strip" aria-label="Key credentials">
-        <div class="cred-item">
-          <span class="cred-value">UEH-ISB</span>
-          <span class="cred-label" data-i18n-html="cred.gpa">Marketing · Year 3 (GPA <span class="count-num" data-target="8.35" data-decimals="2">8.35</span>/10)</span>
-        </div>
-        <div class="cred-item">
-          <span class="cred-value">IELTS <span class="count-num" data-target="7.5" data-decimals="1">7.5</span></span>
-          <span class="cred-label" data-i18n="cred.ielts">British Council · Dec 2023</span>
-        </div>
-        <div class="cred-item">
-          <span class="cred-value"><span class="count-num" data-target="2.7" data-decimals="1" data-suffix="M+">2.7M+</span></span>
-          <span class="cred-label" data-i18n="cred.tiktok">Peak Organic TikTok Views</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section full-section container reveal">
-      <div class="section-header">
-        <span class="section-kicker" data-i18n="about.kicker">01 / About Me</span>
-        <h2 class="section-title" data-i18n="about.title">Why marketing, and how I think.</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-quote-card">
-          <p class="about-quote" data-i18n-html="about.quote">
-            “Marketing is where <em>creativity</em>, <em>understanding people</em>, and <em>creating value</em> meet.”
-          </p>
-          <div class="about-origin">
-            <span class="origin-pill" data-i18n="about.hanoi">Hanoi</span>
-            <span class="origin-arrow" aria-hidden="true">→</span>
-            <span class="origin-pill">Phú Yên</span>
-            <span class="origin-arrow" aria-hidden="true">→</span>
-            <span class="origin-pill" data-i18n="about.hcmc">Ho Chi Minh City</span>
-          </div>
-          <p class="origin-caption" data-i18n="about.originCaption">
-            Living across three regions taught me to adapt quickly and notice how differently people live, think, and make choices.
-          </p>
-        </div>
-
-        <div class="about-copy">
-          <p data-i18n="about.p1">
-            As a kid, I could remember countless TV commercials by heart, from Vinamilk’s singing cows to everyday supplement ads. What fascinated me wasn’t just the visuals, but how a few seconds of music and storytelling could stay in someone’s memory for years.
-          </p>
-          <p data-i18n-html="about.p2">
-            At <strong>UEH-ISB</strong> and through freelance agency work at <a href="https://upbrandtop1.com/" target="_blank" rel="noopener noreferrer" class="inline-link"><strong>UPBRAND TOP 1 AGENCY</strong></a>, I turned that curiosity into a structured habit: start with consumer research, shape a clear positioning or content hypothesis, execute with craft, and read the data honestly afterward.
-          </p>
-          <div class="philosophy-row">
-            <div class="phil-step">
-              <strong data-i18n="about.s1Title">01. Research</strong>
-              <span data-i18n="about.s1Desc">Survey, interviews &amp; comment mining</span>
-            </div>
-            <div class="phil-step">
-              <strong data-i18n="about.s2Title">02. Create</strong>
-              <span data-i18n="about.s2Desc">Positioning, campaign plan &amp; visual craft</span>
-            </div>
-            <div class="phil-step">
-              <strong data-i18n="about.s3Title">03. Iterate</strong>
-              <span data-i18n="about.s3Desc">Power BI, TikTok &amp; YouTube analytics</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Selected Work -->
-    <section id="work" class="section full-section container reveal">
-      <div class="section-header work-header">
-        <div>
-          <span class="section-kicker">02 / NOTEable Projects</span>
-          <h2 class="section-title"><span class="noteable-mark">NOTE</span>able work &amp; real execution.</h2>
-          <p class="section-sub">A curated selection of standout projects from agency work and university.</p>
-        </div>
-        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-          <button class="filter-btn active" data-filter="all" type="button">All (6)</button>
-          <button class="filter-btn" data-filter="agency" type="button">Agency Work (2)</button>
-          <button class="filter-btn" data-filter="academic" type="button">Academic Projects (4)</button>
-          <button class="filter-btn" data-filter="brand" type="button">Brand &amp; Insight</button>
-          <button class="filter-btn" data-filter="data" type="button">Data &amp; Analytics</button>
-        </div>
-      </div>
-
-      <div class="projects-grid">
-        <!-- Project 1: Sa Xi -->
-        <article class="project-card" data-category="academic brand production" data-project="saxi" tabindex="0">
-          <div class="project-media project-media-wide project-media-swap">
-            <img class="img-primary" src="assets/projects/saxi.jpg" alt="Sá Xị Chương Dương TVC and Brand Repositioning" loading="lazy" />
-            <img class="img-hover" src="assets/projects/saxi-result.jpg" alt="Sá Xị Chương Dương TVC Results: 22.6K views and brand response" loading="lazy" />
-            <a class="media-action-pill" href="https://www.facebook.com/share/v/1SjzwLBvWo/" target="_blank" rel="noopener noreferrer">
-              <span class="play-tri" aria-hidden="true">▶</span> Watch TVC
-            </a>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <div class="project-badges">
-                <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
-                <span class="project-tag">Consumer Behaviour</span>
-              </div>
-              <span class="project-metric-badge">22.6K+ Organic Views</span>
-            </div>
-            <h3 class="project-title">Sá Xị Chương Dương: Repositioning a Nostalgic Brand</h3>
-            <p class="project-summary">
-              Repositioned a heritage beverage from a “Forgotten Relic” into a “Timeless Sanctuary” for Gen Z through primary surveys, in-depth interviews, and an emotionally driven TVC.
-            </p>
-            <div class="project-highlights">
-              <div><strong>98%</strong><span>Brand awareness</span></div>
-              <div><strong>50%</strong><span>Rarely consume today</span></div>
-              <div><strong>500+</strong><span>Organic reactions</span></div>
-            </div>
-            <div class="project-footer-links">
-              <button class="project-link" type="button">Read case study →</button>
-              <a class="card-quick-link" href="https://www.facebook.com/share/v/1SjzwLBvWo/" target="_blank" rel="noopener noreferrer">▶ Watch TVC ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 2: MILO Coffee -->
-        <article class="project-card" data-category="academic brand" data-project="milo" tabindex="0">
-          <div class="project-media">
-            <img src="assets/projects/milo-coffee.jpg" alt="Nestlé MILO Coffee Case Study Analysis" loading="lazy" />
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <div class="project-badges">
-                <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
-                <span class="project-tag">Marketing Planning Project</span>
-              </div>
-              <span class="project-metric-badge">Brand Extension Strategy</span>
-            </div>
-            <h3 class="project-title">Nestlé MILO Coffee: Case Study &amp; Consumer Analysis</h3>
-            <p class="project-summary">
-              Evaluated MILO’s 2026 RTD coffee extension for Gen Z using market sizing, Porter’s Five Forces, 4Ps, Multi-Attribute Model, Customer Journey, and in-depth interviews.
-            </p>
-            <div class="project-highlights">
-              <div><strong>220ml RTD</strong><span>Gen Z &amp; Young Adults</span></div>
-              <div><strong>MAM &amp; IDI</strong><span>Primary Consumer Research</span></div>
-            </div>
-            <div class="project-footer-links">
-              <button class="project-link" type="button">Read case study →</button>
-              <a class="card-quick-link" href="https://www.canva.com/design/DAHdavrXxvo/ugmjj9JxkjPChWG_6dx1Fg/edit" target="_blank" rel="noopener noreferrer">Canva Deck ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 3: Magnolia -->
-        <article class="project-card" data-category="academic brand" data-project="magnolia" tabindex="0">
-          <div class="project-media">
-            <img src="assets/projects/magnolia.jpg" alt="Magnolia Therapeutic Shampooing and Spa Retreat" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="media-placeholder">
-              <span>Drop project image here</span>
-              <code>assets/projects/magnolia.jpg</code>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <div class="project-badges">
-                <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
-                <span class="project-tag">Service Marketing</span>
-              </div>
-              <span class="project-metric-badge">9.8 / 10 Score</span>
-            </div>
-            <h3 class="project-title">Magnolia: Therapeutic Shampooing &amp; Spa Retreat</h3>
-            <p class="project-summary">
-              Designed a complete service business from zero: customer personas, journey mapping, frontstage/backstage service blueprint, SERVQUAL standards, and recovery KPIs.
-            </p>
-            <div class="project-highlights">
-              <div><strong>9.8/10</strong><span>Final project score</span></div>
-              <div><strong>5</strong><span>SERVQUAL dimensions</span></div>
-            </div>
-            <div class="project-footer-links">
-              <button class="project-link" type="button">Read case study →</button>
-              <a class="card-quick-link" href="https://www.canva.com/design/DAHXmrNXT7Y/bW6DNUEYmmrCxc9DX9sF0Q/edit" target="_blank" rel="noopener noreferrer">Canva Deck ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 3: Global Superstore -->
-        <article class="project-card" data-category="academic data" data-project="superstore" tabindex="0">
-          <div class="project-media">
-            <img src="assets/projects/superstore.jpg" alt="Global Superstore Power BI Dashboard" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="media-placeholder">
-              <span>Drop project image here</span>
-              <code>assets/projects/superstore.jpg</code>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <div class="project-badges">
-                <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
-                <span class="project-tag">Business Analytics</span>
-              </div>
-              <span class="project-metric-badge">20% Discount Threshold</span>
-            </div>
-            <h3 class="project-title">Global Superstore: Diagnosing Margin Erosion</h3>
-            <p class="project-summary">
-              Cleaned sales data in Excel and built an interactive Power BI dashboard using DAX to uncover why strong revenue growth wasn’t converting into proportional profit.
-            </p>
-            <div class="project-highlights">
-              <div><strong>24.6% vs 12.9%</strong><span>Loss vs Profit SKU discount</span></div>
-              <div><strong>37.2%</strong><span>Total loss from Tables</span></div>
-            </div>
-            <div class="project-footer-links">
-              <button class="project-link" type="button">Read case study →</button>
-              <a class="card-quick-link" href="https://www.canva.com/design/DAHXm8kOLP8/qrvGvBw9AdxdPwdvNkxPqA/edit" target="_blank" rel="noopener noreferrer">Canva Deck ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 4: MV Mot Mai -->
-        <article class="project-card" data-category="agency brand production" data-project="motmai" tabindex="0">
-          <div class="project-media">
-            <img src="assets/projects/motmai.jpg" alt="MV Một Mai Poster and Campaign" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="media-placeholder">
-              <span>Drop project image here</span>
-              <code>assets/projects/motmai.jpg</code>
-            </div>
-            <a class="media-action-pill" href="https://www.youtube.com/watch?v=iKEW45mphe8" target="_blank" rel="noopener noreferrer">
-              <span class="play-tri" aria-hidden="true">▶</span> Watch MV
-            </a>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <div class="project-badges">
-                <span class="origin-badge origin-agency">Real Agency Work</span>
-                <span class="project-tag"><a href="https://upbrandtop1.com/" target="_blank" rel="noopener noreferrer" class="inline-link">UPBRAND TOP 1 AGENCY</a></span>
-              </div>
-              <span class="project-metric-badge">2.2x Baseline Views</span>
-            </div>
-            <h3 class="project-title">MV “Một Mai”: Organic Release &amp; Investor Pitch</h3>
-            <p class="project-summary">
-              Led audience research, pre/launch/post-launch communication plan, BTS production, poster design, and investor proposal for an independent music video with zero paid ads.
-            </p>
-            <div class="project-highlights">
-              <div><strong>11K</strong><span>Organic views (7 days)</span></div>
-              <div><strong>50M VND</strong><span>Funding secured</span></div>
-            </div>
-            <div class="project-footer-links">
-              <button class="project-link" type="button">Read case study →</button>
-              <a class="card-quick-link" href="https://www.youtube.com/watch?v=iKEW45mphe8" target="_blank" rel="noopener noreferrer">▶ Watch MV ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 5: TikTok Growth -->
-        <article class="project-card" data-category="agency production data" data-project="tiktok" tabindex="0">
-          <div class="project-media project-media-split">
-            <a class="split-thumb" href="https://www.tiktok.com/@chitam.official/video/7601850788561816852" target="_blank" rel="noopener noreferrer" title="Watch 2.7M views TikTok video">
-              <img src="assets/projects/tiktok-1.jpg" alt="Mùa Ryo Sushi TikTok 2.7M views" loading="lazy" />
-              <span class="split-badge">▶ 2.7M Views</span>
-            </a>
-            <a class="split-thumb" href="https://www.tiktok.com/@chitam.official/video/7610011941729275156" target="_blank" rel="noopener noreferrer" title="Watch 500K+ views TikTok video">
-              <img src="assets/projects/tiktok-2.jpg" alt="Chuyến Tàu Khổ Qua Rừng TikTok 500K+ views" loading="lazy" />
-              <span class="split-badge">▶ 500K+ Views</span>
-            </a>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <div class="project-badges">
-                <span class="origin-badge origin-agency">Real Agency Work</span>
-                <span class="project-tag"><a href="https://upbrandtop1.com/" target="_blank" rel="noopener noreferrer" class="inline-link">UPBRAND TOP 1 AGENCY</a></span>
-              </div>
-              <span class="project-metric-badge">2.7M Peak Views</span>
-            </div>
-            <h3 class="project-title">TikTok Channel Growth: Iterative Hook &amp; Analytics</h3>
-            <p class="project-summary">
-              Fully edited and supported on-set filming while using comment mining, competitor benchmarking, and TikTok Analytics to break past an early 37–60K view plateau.
-            </p>
-            <div class="project-highlights">
-              <div><strong>2.7M / 786K</strong><span>Top video views</span></div>
-              <div><strong>93–96%</strong><span>Non-follower reach</span></div>
-            </div>
-            <div class="project-footer-links">
-              <button class="project-link" type="button">Read case study →</button>
-              <div class="quick-link-group">
-                <a class="card-quick-link" href="https://www.tiktok.com/@chitam.official/video/7601850788561816852" target="_blank" rel="noopener noreferrer">▶ 2.7M ↗</a>
-                <a class="card-quick-link" href="https://www.tiktok.com/@chitam.official/video/7610011941729275156" target="_blank" rel="noopener noreferrer">▶ 500K+ ↗</a>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Capabilities -->
-    <section id="capabilities" class="section full-section container reveal">
-      <div class="section-header">
-        <span class="section-kicker" data-i18n="cap.kicker">03 / Capabilities</span>
-        <h2 class="section-title" data-i18n="cap.title">Skills &amp; toolkit.</h2>
-      </div>
-      <div class="cap-grid">
-        <div class="cap-card">
-          <h3 data-i18n="cap.c1Title">Research &amp; Strategy</h3>
-          <p data-i18n="cap.c1Desc">Turning qualitative and quantitative signals into clear brand positioning and actionable campaign roadmaps.</p>
-          <ul class="tag-list">
-            <li>Consumer Insights</li>
-            <li>Market Research</li>
-            <li>Competitor Analysis</li>
-            <li>Campaign Planning</li>
-            <li>IMC</li>
-            <li>Service Blueprinting</li>
-          </ul>
-        </div>
-        <div class="cap-card">
-          <h3 data-i18n="cap.c2Title">Data &amp; Analytics</h3>
-          <p data-i18n="cap.c2Desc">Reading performance honestly, separating correlation from causation and diagnosing business bottlenecks.</p>
-          <ul class="tag-list">
-            <li>Power BI (DAX)</li>
-            <li>Microsoft Excel</li>
-            <li>TikTok Analytics</li>
-            <li>YouTube Studio</li>
-            <li>Survey Analysis</li>
-          </ul>
-        </div>
-        <div class="cap-card">
-          <h3 data-i18n="cap.c3Title">Creative &amp; Execution</h3>
-          <p data-i18n="cap.c3Desc">Bridging strategy decks with real-world production so ideas stay coherent from brief to final cut.</p>
-          <ul class="tag-list">
-            <li>Adobe Premiere Pro</li>
-            <li>CapCut</li>
-            <li>Canva</li>
-            <li>Storyboarding &amp; Shotlists</li>
-            <li>On-set Production</li>
-            <li>IELTS 7.5 (EN / VI)</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section full-section container reveal">
-      <div class="contact-box">
-        <div>
-          <span class="section-kicker" data-i18n="contact.kicker">04 / Contact</span>
-          <h2 class="contact-title" data-i18n="contact.title">Looking for a curious, data-minded Marketing Intern?</h2>
-          <p class="contact-desc" data-i18n="contact.desc">
-            Based in Ho Chi Minh City (District 6) and available for Brand Marketing, Consumer Insight, Strategic Planning, or Marketing Intern roles.
-          </p>
-        </div>
-        <div class="contact-actions">
-          <button id="copyEmailBtn" class="btn btn-primary" type="button" data-email="phamlesonwork@gmail.com">
-            Copy email: phamlesonwork@gmail.com
+      <div class="riso-stage">
+        <div class="wordmark-stage" id="wordmarkStage" role="heading" aria-level="1" aria-label="Pọrtfoliô">
+          <button type="button" class="word-letter" data-idx="0" aria-label="P" style="left: 0.19%; top: 12.21%; width: 17.49%; height: 79.77%;">
+            <img src="assets/hero/letter-0.png" alt="" />
           </button>
-          <div class="contact-meta">
-            <a href="https://www.linkedin.com/in/pham-le-son-622b18346/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <span>·</span>
-            <span>0966 275 464</span>
+          <button type="button" class="word-letter" data-idx="1" aria-label="ọ" style="left: 16.92%; top: 24.05%; width: 13.69%; height: 74.81%;">
+            <img src="assets/hero/letter-1.png" alt="" />
+          </button>
+          <button type="button" class="word-letter" data-idx="2" aria-label="r" style="left: 30.42%; top: 21.37%; width: 10.93%; height: 58.78%;">
+            <img src="assets/hero/letter-2.png" alt="" />
+          </button>
+          <button type="button" class="word-letter" data-idx="3" aria-label="t" style="left: 40.87%; top: 8.78%; width: 10.17%; height: 73.66%;">
+            <img src="assets/hero/letter-3.png" alt="" />
+          </button>
+          <button type="button" class="word-letter" data-idx="4" aria-label="f" style="left: 50.00%; top: 3.82%; width: 11.50%; height: 81.30%;">
+            <img src="assets/hero/letter-4.png" alt="" />
+          </button>
+          <button type="button" class="word-letter" data-idx="5" aria-label="o" style="left: 59.51%; top: 24.43%; width: 13.59%; height: 58.40%;">
+            <img src="assets/hero/letter-5.png" alt="" />
+          </button>
+          <button type="button" class="word-letter" data-idx="6" aria-label="l" style="left: 73.00%; top: 0.76%; width: 7.22%; height: 79.39%;">
+            <img src="assets/hero/letter-6.png" alt="" />
+          </button>
+          <button type="button" class="word-letter" data-idx="7" aria-label="i" style="left: 79.94%; top: 7.25%; width: 6.65%; height: 74.43%;">
+            <img src="assets/hero/letter-7.png" alt="" />
+          </button>
+          <button type="button" class="word-letter" data-idx="8" aria-label="ô" style="left: 85.84%; top: 8.40%; width: 13.78%; height: 79.39%;">
+            <img src="assets/hero/letter-8.png" alt="" />
+          </button>
+        </div>
+
+        <div class="character-stage" id="characterStage" role="button" tabindex="0" aria-label="Interactive illustration of Phạm Lê Sơn">
+          <div class="character-breathe">
+            <img class="character-img" src="assets/hero/character.png" alt="Illustration of Phạm Lê Sơn throwing a peace sign" />
+
+            <svg class="eyes-overlay" id="eyesOverlay" viewBox="0 0 621 434" aria-hidden="true">
+              <defs>
+                <clipPath id="clipLeftEye">
+                  <path d="M 248 151 L 296 140 C 299 162, 289 178, 274 179 C 258 180, 248 168, 248 151 Z" />
+                </clipPath>
+                <clipPath id="clipRightEye">
+                  <path d="M 332 133 L 385 121 C 388 145, 377 162, 361 163 C 344 164, 333 151, 332 133 Z" />
+                </clipPath>
+                <filter id="xeroxPupil" x="-15%" y="-15%" width="130%" height="130%">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="noise" />
+                  <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.3" xChannelSelector="R" yChannelSelector="G" />
+                </filter>
+              </defs>
+
+              <g clip-path="url(#clipLeftEye)">
+                <g id="pupilLeft" filter="url(#xeroxPupil)">
+                  <circle class="pupil-shape" cx="274" cy="153" r="12.5" />
+                </g>
+                <rect class="eyelid-shape" x="242" y="134" width="60" height="52" transform="rotate(-13 272 150)" />
+              </g>
+
+              <g clip-path="url(#clipRightEye)">
+                <g id="pupilRight" filter="url(#xeroxPupil)">
+                  <circle class="pupil-shape" cx="360" cy="136" r="13" />
+                </g>
+                <rect class="eyelid-shape" x="326" y="116" width="64" height="54" transform="rotate(-13 358 134)" />
+              </g>
+            </svg>
           </div>
         </div>
+      </div>
+
+      <div class="riso-footer">
+        <div class="riso-identity">
+          <span class="riso-name">Phạm Lê Sơn</span>
+        </div>
+
+        <a href="#about" class="riso-scroll">
+          <span class="riso-year">Marketing · HCMC · 2027</span>
+          <span>Explore</span>
+          <span class="riso-scroll-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 3v10M4 9l4 4 4-4" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About (Risograph Warm Sand Paper + Swinging "Your Company" ID Badge) -->
+    <section id="about" class="riso-about">
+      <div class="riso-about-grain" aria-hidden="true"></div>
+      <div class="container riso-about-grid">
+        <!-- Left: Interactive Swinging "YOUR COMPANY" Staff ID Card -->
+        <div class="badge-stage">
+          <div class="badge-pivot" id="badgePivot">
+            <div class="badge-lanyard" aria-hidden="true">
+              <span class="lanyard-text">2027</span>
+            </div>
+            <div class="badge-clasp" aria-hidden="true">
+              <span class="clasp-ring"></span>
+              <span class="clasp-clip"></span>
+            </div>
+
+            <div class="company-badge" id="companyBadge" role="region" aria-label="Interactive company staff badge preview">
+              <div class="badge-slot" aria-hidden="true"></div>
+
+              <div class="badge-org-bar" title="Click company name to type yours">
+                <div class="badge-org-edit-wrap">
+                  <span class="badge-org-name" id="badgeCompanyName" contenteditable="true" spellcheck="false" role="textbox" aria-label="Edit company name on badge">YOUR COMPANY</span>
+                  <svg class="badge-edit-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M11.3 2.7a1.6 1.6 0 0 1 2.2 2.2L5.5 13l-3 .8.8-3 8-8.1Z" />
+                  </svg>
+                </div>
+                <span class="badge-org-year">2027</span>
+              </div>
+
+              <div class="badge-photo-wrap">
+                <img src="assets/profile.jpg" alt="Portrait of Phạm Lê Sơn" draggable="false" />
+                <span class="badge-status-tag">
+                  <span class="badge-status-dot" aria-hidden="true"></span>
+                  READY TO JOIN
+                </span>
+              </div>
+
+              <div class="badge-details">
+                <strong class="badge-person">PHẠM LÊ SƠN</strong>
+                <span class="badge-role">Marketing Intern</span>
+                <div class="badge-meta-grid">
+                  <div>
+                    <span class="meta-k">SCHOOL</span>
+                    <span class="meta-v">UEH-ISB</span>
+                  </div>
+                  <div>
+                    <span class="meta-k">GPA / IELTS</span>
+                    <span class="meta-v">8.35 · 7.5</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="badge-barcode" aria-hidden="true">
+                <svg viewBox="0 0 220 26" preserveAspectRatio="none">
+                  <rect x="0" y="0" width="3" height="26"/><rect x="6" y="0" width="1.5" height="26"/><rect x="10" y="0" width="4" height="26"/>
+                  <rect x="17" y="0" width="2" height="26"/><rect x="22" y="0" width="5" height="26"/><rect x="30" y="0" width="1.5" height="26"/>
+                  <rect x="35" y="0" width="3" height="26"/><rect x="41" y="0" width="2" height="26"/><rect x="46" y="0" width="4.5" height="26"/>
+                  <rect x="54" y="0" width="1.5" height="26"/><rect x="59" y="0" width="3" height="26"/><rect x="66" y="0" width="5" height="26"/>
+                  <rect x="74" y="0" width="2" height="26"/><rect x="79" y="0" width="1.5" height="26"/><rect x="84" y="0" width="4" height="26"/>
+                  <rect x="91" y="0" width="2" height="26"/><rect x="97" y="0" width="3.5" height="26"/><rect x="104" y="0" width="1.5" height="26"/>
+                  <rect x="109" y="0" width="5" height="26"/><rect x="117" y="0" width="2" height="26"/><rect x="123" y="0" width="3" height="26"/>
+                  <rect x="129" y="0" width="1.5" height="26"/><rect x="134" y="0" width="4.5" height="26"/><rect x="142" y="0" width="2" height="26"/>
+                  <rect x="148" y="0" width="3" height="26"/><rect x="155" y="0" width="5" height="26"/><rect x="163" y="0" width="1.5" height="26"/>
+                  <rect x="168" y="0" width="3.5" height="26"/><rect x="175" y="0" width="2" height="26"/><rect x="180" y="0" width="4" height="26"/>
+                  <rect x="188" y="0" width="1.5" height="26"/><rect x="193" y="0" width="3" height="26"/><rect x="200" y="0" width="5" height="26"/>
+                  <rect x="208" y="0" width="2" height="26"/><rect x="214" y="0" width="6" height="26"/>
+                </svg>
+                <span>ID · PLS-2027-HCMC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Clean, Breathable About Copy -->
+        <div class="riso-about-copy">
+          <div class="riso-about-top">
+            <h2 class="riso-about-title">About me</h2>
+            <span class="zine-folio" aria-hidden="true"><span class="zine-cross">+</span>P.02</span>
+          </div>
+
+          <p class="riso-p">
+            Hi, I’m Son, a final-year Marketing student at <strong>UEH-ISB</strong>, freelancing at <a href="https://upbrandtop1.com/" target="_blank" rel="noopener noreferrer" class="riso-inline-link">UPBRAND TOP 1 AGENCY</a> for a year.
+          </p>
+
+          <p class="riso-p">
+            I believe real effort solves most problems. I adapt quickly, work well in teams, and enjoy turning consumer insights into campaigns that ship.
+          </p>
+
+          <p class="riso-p">
+            I’m eager to learn, grow professionally, and help your brand connect with its audience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work (Gallery Dark: Clean Obsidian 2-Column Cards) -->
+    <section id="work" class="mono-work">
+      <div class="work-grid-lines" aria-hidden="true"></div>
+      <div class="riso-grain" aria-hidden="true"></div>
+
+      <div class="mono-work-inner">
+        <div class="mono-work-head">
+          <div>
+            <div class="mono-work-title-row">
+              <h2 class="mono-work-title"><span class="noteable-mark">NOTE</span>able work &amp; real execution.</h2>
+              <span class="zine-folio" aria-hidden="true"><span class="zine-cross">+</span>P.03</span>
+            </div>
+            <p class="mono-work-sub">A curated selection of standout projects from agency work and university.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true"><span class="btn-fill" aria-hidden="true"></span><span>All (7)</span></button>
+            <button class="filter-btn" data-filter="agency" type="button" role="tab" aria-selected="false"><span class="btn-fill" aria-hidden="true"></span><span>Agency Work (2)</span></button>
+            <button class="filter-btn" data-filter="academic" type="button" role="tab" aria-selected="false"><span class="btn-fill" aria-hidden="true"></span><span>Academic Projects (5)</span></button>
+            <button class="filter-btn" data-filter="brand" type="button" role="tab" aria-selected="false"><span class="btn-fill" aria-hidden="true"></span><span>Brand &amp; IMC</span></button>
+            <button class="filter-btn" data-filter="data" type="button" role="tab" aria-selected="false"><span class="btn-fill" aria-hidden="true"></span><span>Data &amp; Analytics</span></button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="workGrid">
+          <!-- Project 1: MV Một Mai -->
+          <article class="project-card" data-category="agency brand production" data-project="motmai" tabindex="0">
+            <div class="project-media">
+              <img src="assets/projects/motmai.jpg" alt="MV Một Mai Poster and Campaign" loading="lazy" />
+              <a class="media-action-pill" href="https://www.youtube.com/watch?v=iKEW45mphe8" target="_blank" rel="noopener noreferrer">
+                <span class="play-tri" aria-hidden="true">▶</span> Watch MV
+              </a>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-badges">
+                  <span class="origin-badge origin-agency">Real Agency Work</span>
+                  <span class="project-tag"><a href="https://upbrandtop1.com/" target="_blank" rel="noopener noreferrer" class="work-inline-link">UPBRAND TOP 1 AGENCY</a></span>
+                </div>
+                <span class="project-metric-badge">2.2x Baseline Views</span>
+              </div>
+              <h3 class="project-title">MV “Một Mai”: Organic Release &amp; Investor Pitch</h3>
+              <p class="project-summary">
+                Built the audience research, 3-phase communication plan, BTS video coverage, poster design, and investor pitch materials for an independent music video with zero paid ads.
+              </p>
+              <div class="project-highlights">
+                <div><strong>11K</strong><span>Organic views (7 days)</span></div>
+                <div><strong>50M VND</strong><span>Funding secured</span></div>
+              </div>
+              <div class="project-footer-links">
+                <button class="project-link" type="button">Read case study →</button>
+                <a class="card-quick-link" href="https://www.youtube.com/watch?v=iKEW45mphe8" target="_blank" rel="noopener noreferrer">▶ Watch MV ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Sá Xị -->
+          <article class="project-card" data-category="academic brand production" data-project="saxi" tabindex="0">
+            <div class="project-media project-media-swap">
+              <img class="img-primary" src="assets/projects/saxi.jpg" alt="Sá Xị Chương Dương TVC and Brand Repositioning" loading="lazy" />
+              <img class="img-hover" src="assets/projects/saxi-result.jpg" alt="Sá Xị Chương Dương TVC Results: 22.6K views and brand response" loading="lazy" />
+              <a class="media-action-pill" href="https://www.facebook.com/share/v/1SjzwLBvWo/" target="_blank" rel="noopener noreferrer">
+                <span class="play-tri" aria-hidden="true">▶</span> Watch TVC
+              </a>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-badges">
+                  <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
+                  <span class="project-tag">Consumer Behaviour</span>
+                </div>
+                <span class="project-metric-badge">22.6K+ Organic Views</span>
+              </div>
+              <h3 class="project-title">Sá Xị Chương Dương: Repositioning a Nostalgic Brand</h3>
+              <p class="project-summary">
+                Repositioned a heritage beverage from a “Forgotten Relic” into a “Timeless Sanctuary” for Gen Z through primary surveys, in-depth interviews, and an emotionally driven TVC that sparked 500+ organic reactions.
+              </p>
+              <div class="project-highlights">
+                <div><strong>98%</strong><span>Brand awareness</span></div>
+                <div><strong>50%</strong><span>Rarely consume today</span></div>
+                <div><strong>500+</strong><span>Organic reactions</span></div>
+              </div>
+              <div class="project-footer-links">
+                <button class="project-link" type="button">Read case study →</button>
+                <a class="card-quick-link" href="https://www.facebook.com/share/v/1SjzwLBvWo/" target="_blank" rel="noopener noreferrer">▶ Watch TVC ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: MILO Mocha (Upgraded Midterm + Final Relaunch) -->
+          <article class="project-card" data-category="academic brand" data-project="milo" tabindex="0">
+            <div class="project-media project-media-swap">
+              <img class="img-primary" src="assets/projects/milo-mocha.jpg" alt="Nestlé MILO Mocha Instant Coffee Mix Relaunch" loading="lazy" />
+              <img class="img-hover" src="assets/projects/milo-coffee.jpg" alt="Nestlé MILO Coffee Midterm Case Study Analysis" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-badges">
+                  <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
+                  <span class="project-tag">Marketing Planning Project</span>
+                </div>
+                <span class="project-metric-badge">17x Market Pivot</span>
+              </div>
+              <h3 class="project-title">Nestlé MILO Mocha: Product Pivot &amp; Relaunch Plan</h3>
+              <p class="project-summary">
+                Diagnosed why RTD MILO Coffee (only 0.18% coffee) struggled with repeat purchase, then proposed retiring the can to relaunch as MILO Mocha Instant Coffee Mix with full IMC, Trade, and KPI plans.
+              </p>
+              <div class="project-highlights">
+                <div><strong>3,400B vs 199B</strong><span>Instant vs RTD market (VND)</span></div>
+                <div><strong>~6,100 VND</strong><span>Per sachet (~40% of RTD can)</span></div>
+              </div>
+              <div class="project-footer-links">
+                <button class="project-link" type="button">Read case study →</button>
+                <a class="card-quick-link" href="https://www.canva.com/d/3UwoEsK0fpyP35T" target="_blank" rel="noopener noreferrer">Relaunch Deck ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: OLIPOP Vietnam Market Entry -->
+          <article class="project-card" data-category="academic brand" data-project="olipop" tabindex="0">
+            <div class="project-media project-media-swap">
+              <img class="img-primary" src="assets/projects/olipop.jpg" alt="OLIPOP Vietnam Market Entry Marketing Plan" loading="lazy" />
+              <img class="img-hover" src="assets/projects/olipop-imc2.jpg" alt="OLIPOP IMC Phase 2 Engage featuring Wren Evans and KOC campaign" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-badges">
+                  <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
+                  <span class="project-tag">Strategic Marketing</span>
+                </div>
+                <span class="project-metric-badge">18B VND IMC Plan</span>
+              </div>
+              <h3 class="project-title">OLIPOP: Vietnam Market Entry &amp; 3-Phase IMC Plan</h3>
+              <p class="project-summary">
+                Built a Vietnam market-entry proposal using a Flanker strategy in functional soda: imported 222ml MINI trial to local 355ml cans, hotpot/BBQ on-trade combos, KOC mukbangs, and Tết limited flavors.
+              </p>
+              <div class="project-highlights">
+                <div><strong>187.25B VND</strong><span>Year-1 revenue target</span></div>
+                <div><strong>1.22M</strong><span>Projected unique buyers</span></div>
+              </div>
+              <div class="project-footer-links">
+                <button class="project-link" type="button">Read case study →</button>
+                <a class="card-quick-link" href="https://www.canva.com/d/4kbXcwWRWtdGmbu" target="_blank" rel="noopener noreferrer">Canva Deck ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Magnolia -->
+          <article class="project-card" data-category="academic brand" data-project="magnolia" tabindex="0">
+            <div class="project-media">
+              <img src="assets/projects/magnolia.jpg" alt="Magnolia Therapeutic Shampooing and Spa Retreat" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-badges">
+                  <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
+                  <span class="project-tag">Service Marketing</span>
+                </div>
+                <span class="project-metric-badge">9.8 / 10 Score</span>
+              </div>
+              <h3 class="project-title">Magnolia: Therapeutic Shampooing &amp; Spa Retreat</h3>
+              <p class="project-summary">
+                Designed a complete service business from zero as a group project: customer personas, journey mapping, frontstage/backstage service blueprint, SERVQUAL standards, and recovery KPIs.
+              </p>
+              <div class="project-highlights">
+                <div><strong>9.8/10</strong><span>Final project score</span></div>
+                <div><strong>5</strong><span>SERVQUAL dimensions</span></div>
+              </div>
+              <div class="project-footer-links">
+                <button class="project-link" type="button">Read case study →</button>
+                <a class="card-quick-link" href="https://www.canva.com/design/DAHXmrNXT7Y/bW6DNUEYmmrCxc9DX9sF0Q/view" target="_blank" rel="noopener noreferrer">Canva Deck ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Global Superstore -->
+          <article class="project-card" data-category="academic data" data-project="superstore" tabindex="0">
+            <div class="project-media">
+              <img src="assets/projects/superstore.jpg" alt="Global Superstore Power BI Dashboard" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-badges">
+                  <span class="origin-badge origin-academic">Academic · UEH-ISB</span>
+                  <span class="project-tag">Business Analytics</span>
+                </div>
+                <span class="project-metric-badge">20% Discount Threshold</span>
+              </div>
+              <h3 class="project-title">Global Superstore: Diagnosing Margin Erosion</h3>
+              <p class="project-summary">
+                Cleaned sales data in Excel and built an interactive Power BI dashboard using DAX to uncover why strong revenue growth wasn’t converting into proportional profit.
+              </p>
+              <div class="project-highlights">
+                <div><strong>24.6% vs 12.9%</strong><span>Loss vs Profit SKU discount</span></div>
+                <div><strong>37.2%</strong><span>Total loss from Tables</span></div>
+              </div>
+              <div class="project-footer-links">
+                <button class="project-link" type="button">Read case study →</button>
+                <a class="card-quick-link" href="https://www.canva.com/design/DAHXm8kOLP8/qrvGvBw9AdxdPwdvNkxPqA/view" target="_blank" rel="noopener noreferrer">Canva Deck ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: TikTok Growth -->
+          <article class="project-card" data-category="agency production data" data-project="tiktok" tabindex="0">
+            <div class="project-media project-media-split">
+              <a class="split-thumb" href="https://www.tiktok.com/@chitam.official/video/7601850788561816852" target="_blank" rel="noopener noreferrer" title="Watch 2.7M views TikTok video">
+                <img src="assets/projects/tiktok-1.jpg" alt="Mùa Ryo Sushi TikTok 2.7M views" loading="lazy" />
+                <span class="split-badge">▶ 2.7M Views</span>
+              </a>
+              <a class="split-thumb" href="https://www.tiktok.com/@chitam.official/video/7610011941729275156" target="_blank" rel="noopener noreferrer" title="Watch 440K+ views TikTok video">
+                <img src="assets/projects/tiktok-2.jpg" alt="Chuyến Tàu Khổ Qua Rừng TikTok 440K+ views" loading="lazy" />
+                <span class="split-badge">▶ 440K+ Views</span>
+              </a>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-badges">
+                  <span class="origin-badge origin-agency">Real Agency Work</span>
+                  <span class="project-tag"><a href="https://upbrandtop1.com/" target="_blank" rel="noopener noreferrer" class="work-inline-link">UPBRAND TOP 1 AGENCY</a></span>
+                </div>
+                <span class="project-metric-badge">2.7M Peak Views</span>
+              </div>
+              <h3 class="project-title">TikTok Channel Growth: Iterative Hook &amp; Analytics</h3>
+              <p class="project-summary">
+                Fully edited and supported on-set filming while using comment mining, competitor benchmarking, and TikTok Analytics to break past an early 37–60K view plateau.
+              </p>
+              <div class="project-highlights">
+                <div><strong>2.7M / 786K</strong><span>Top video views</span></div>
+                <div><strong>93–96%</strong><span>Non-follower reach</span></div>
+              </div>
+              <div class="project-footer-links">
+                <button class="project-link" type="button">Read case study →</button>
+                <div class="quick-link-group">
+                  <a class="card-quick-link" href="https://www.tiktok.com/@chitam.official/video/7601850788561816852" target="_blank" rel="noopener noreferrer">▶ 2.7M ↗</a>
+                  <a class="card-quick-link" href="https://www.tiktok.com/@chitam.official/video/7610011941729275156" target="_blank" rel="noopener noreferrer">▶ 440K+ ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities (Sand Paper Editorial Ledger) -->
+    <section id="capabilities" class="riso-caps">
+      <div class="riso-about-grain" aria-hidden="true"></div>
+
+      <div class="riso-caps-head">
+        <div class="riso-caps-title-wrap">
+          <h2 class="riso-caps-title">Skills &amp; toolkit</h2>
+          <span class="zine-folio" aria-hidden="true"><span class="zine-cross">+</span>P.04</span>
+        </div>
+        <p class="riso-caps-sub">Core skills and tools I use across research, reporting, and content.</p>
+      </div>
+
+      <div class="cap-ledger">
+        <div class="cap-row" tabindex="0">
+          <div class="cap-row-fill" aria-hidden="true"></div>
+          <div class="cap-row-inner">
+            <h3 class="cap-row-title">Marketing &amp; Research</h3>
+            <div class="cap-row-right">
+              <p class="cap-row-desc">Surveys, interviews, and turning findings into campaign plans.</p>
+              <ul class="cap-pills">
+                <li>Market Research</li>
+                <li>Consumer Insights</li>
+                <li>Competitor Analysis</li>
+                <li>Campaign Planning</li>
+                <li>IMC</li>
+                <li>Content Strategy</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap-row" tabindex="0">
+          <div class="cap-row-fill" aria-hidden="true"></div>
+          <div class="cap-row-inner">
+            <h3 class="cap-row-title">Data &amp; Analytics</h3>
+            <div class="cap-row-right">
+              <p class="cap-row-desc">Cleaning data, building dashboards, and tracking organic content performance.</p>
+              <ul class="cap-pills">
+                <li>Power BI (DAX)</li>
+                <li>Microsoft Excel</li>
+                <li>Google Sheets</li>
+                <li>TikTok Analytics</li>
+                <li>YouTube Studio</li>
+                <li>Survey Analysis</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap-row" tabindex="0">
+          <div class="cap-row-fill" aria-hidden="true"></div>
+          <div class="cap-row-inner">
+            <h3 class="cap-row-title">Creative &amp; Tools</h3>
+            <div class="cap-row-right">
+              <p class="cap-row-desc">Decks, visuals, short-form video editing, and everyday AI tools for research.</p>
+              <ul class="cap-pills">
+                <li>Canva</li>
+                <li>CapCut</li>
+                <li>Adobe Premiere Pro</li>
+                <li>PowerPoint</li>
+                <li>Storyboarding</li>
+                <li>AI Tools (ChatGPT, Claude, Gemini)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer (Risograph Indigo Paper Bookend) -->
+    <section id="contact" class="riso-contact">
+      <div class="riso-vignette" aria-hidden="true"></div>
+      <div class="riso-grain" aria-hidden="true"></div>
+
+      <div class="riso-contact-inner">
+        <div class="riso-contact-grid">
+          <div class="riso-contact-left">
+            <div class="riso-contact-title-row">
+              <h2 class="riso-contact-title">Let’s talk</h2>
+              <span class="zine-folio" aria-hidden="true"><span class="zine-cross">+</span>P.05</span>
+            </div>
+            <p class="riso-contact-desc">
+              Based in Ho Chi Minh City. Open to Marketing, Brand, and Consumer Insight internships.
+            </p>
+            <button type="button" class="contact-cameo" id="contactCameo" aria-label="Say hi to Phạm Lê Sơn's illustration">
+              <span class="contact-cameo-art">
+                <img src="assets/hero/character.png" alt="" loading="lazy" draggable="false" />
+                <svg class="eyes-overlay" viewBox="0 0 621 434" aria-hidden="true">
+                  <circle class="pupil-shape" cx="274" cy="157" r="12.5" />
+                  <circle class="pupil-shape" cx="360" cy="140" r="13" />
+                </svg>
+              </span>
+              <span class="contact-cameo-tag" id="contactCameoTag">Say hi!</span>
+            </button>
+          </div>
+
+          <div class="riso-contact-rows">
+            <div class="riso-contact-row">
+              <span class="rc-label">Email</span>
+              <a class="rc-value" href="mailto:phamlesonwork@gmail.com">phamlesonwork@gmail.com</a>
+              <button type="button" class="rc-copy" data-copy="phamlesonwork@gmail.com">Copy</button>
+            </div>
+            <div class="riso-contact-row">
+              <span class="rc-label">Phone</span>
+              <a class="rc-value" href="tel:0966275464">0966 275 464</a>
+              <button type="button" class="rc-copy" data-copy="0966275464">Copy</button>
+            </div>
+            <div class="riso-contact-row">
+              <span class="rc-label">LinkedIn</span>
+              <a class="rc-value" href="https://www.linkedin.com/in/pham-le-son-622b18346/" target="_blank" rel="noopener noreferrer">in/pham-le-son-622b18346 ↗</a>
+            </div>
+            <div class="riso-contact-row">
+              <span class="rc-label">Resume</span>
+              <a class="rc-value" href="assets/Pham-Le-Son-Marketing-Intern-CV.pdf" target="_blank" rel="noopener noreferrer">Pham Le Son · CV (PDF) ↗</a>
+              <a class="rc-copy" href="assets/Pham-Le-Son-Marketing-Intern-CV.pdf" download="Pham-Le-Son-Marketing-Intern-CV.pdf">Download</a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="riso-site-footer">
+          <span>© 2027 Phạm Lê Sơn</span>
+          <span>UEH-ISB · Marketing</span>
+        </footer>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer container">
-    <span>© <span id="year"></span> Phạm Lê Sơn</span>
-    <span>Consumer Insight &amp; Brand Strategy</span>
-  </footer>
-
-  <!-- Mini Music Player (opt-in) -->
-  <div class="music-pill" id="musicPill">
-    <button id="musicToggle" class="music-btn" type="button" aria-label="Play background music">
-      <span class="music-icon" id="musicIcon">▶</span>
+  <!-- Right-side Draggable Rappelling Spider-Cat Scroll Tracker -->
+  <div class="spider-scroll" id="spiderScroll" aria-hidden="true">
+    <div class="spider-thread" id="spiderThread"></div>
+    <button type="button" class="spider-cat-btn" id="spiderCatBtn" aria-label="Drag to scroll or click to return to top" title="Drag to scroll · Click for top">
+      <img src="assets/spider-cat.png" alt="" draggable="false" />
     </button>
-    <div class="music-meta">
-      <span class="music-title" id="musicTitle">Now Playing my fav music :3</span>
-      <span class="music-status" id="musicStatus">Click to play</span>
-    </div>
-    <div class="eq-bars" aria-hidden="true">
-      <span></span><span></span><span></span>
-    </div>
-    <audio id="bgAudio" src="assets/audio/bg-music.mp3" loop preload="none"></audio>
   </div>
 
-  <!-- Right-side Section Indicator -->
-  <nav class="section-dots" aria-label="Section navigation">
-    <button class="dot-btn active" data-target="#top" data-label="Intro" type="button" aria-label="Go to Intro"></button>
-    <button class="dot-btn" data-target="#about" data-label="About" type="button" aria-label="Go to About"></button>
-    <button class="dot-btn" data-target="#work" data-label="Work" type="button" aria-label="Go to Selected Work"></button>
-    <button class="dot-btn" data-target="#capabilities" data-label="Skills" type="button" aria-label="Go to Capabilities"></button>
-    <button class="dot-btn" data-target="#contact" data-label="Contact" type="button" aria-label="Go to Contact"></button>
-  </nav>
+  <!-- Quick View Modal (Results at a glance) -->
+  <div id="qvModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="modal-panel qv-panel" data-lenis-prevent>
+      <div class="modal-head">
+        <span class="modal-kicker">Results at a glance · 2027</span>
+        <button id="closeQuickView" class="icon-btn" type="button" aria-label="Close Quick View">✕</button>
+      </div>
+      <h2 id="qvTitle" class="modal-title">Selected Highlights</h2>
+      <div class="qv-grid">
+        <button type="button" class="qv-card" data-open-case="tiktok">
+          <span class="qv-tag">UPBRAND TOP 1 · TikTok</span>
+          <strong>2.7M+</strong>
+          <span>Peak organic views (+786K &amp; 440K+ hits)</span>
+        </button>
+        <button type="button" class="qv-card" data-open-case="saxi">
+          <span class="qv-tag">UEH-ISB · Consumer Behaviour</span>
+          <strong>22.6K+</strong>
+          <span>Organic Facebook TVC views &amp; brand reply</span>
+        </button>
+        <button type="button" class="qv-card" data-open-case="magnolia">
+          <span class="qv-tag">UEH-ISB · Service Marketing</span>
+          <strong>9.8 / 10</strong>
+          <span>Final score for end-to-end service blueprint</span>
+        </button>
+        <button type="button" class="qv-card" data-open-case="motmai">
+          <span class="qv-tag">UPBRAND TOP 1 · MV Launch</span>
+          <strong>11K · 50M</strong>
+          <span>2.2x organic baseline &amp; 50M VND funded</span>
+        </button>
+        <button type="button" class="qv-card" data-open-case="superstore">
+          <span class="qv-tag">UEH-ISB · Power BI (DAX)</span>
+          <strong>&gt; 20%</strong>
+          <span>Discount threshold causing negative margin</span>
+        </button>
+        <button type="button" class="qv-card" data-open-case="milo">
+          <span class="qv-tag">UEH-ISB · Marketing Planning</span>
+          <strong>17x Market</strong>
+          <span>MILO Mocha instant sachet relaunch &amp; IMC</span>
+        </button>
+        <button type="button" class="qv-card qv-wide" data-open-case="olipop">
+          <span class="qv-tag">UEH-ISB · Strategic Marketing (SMM)</span>
+          <strong>187.25B VND · 18B IMC</strong>
+          <span>OLIPOP Vietnam market entry: Flanker strategy, 222ml trial to 355ml local production &amp; 3-phase IMC</span>
+        </button>
+      </div>
+      <div class="qv-footer">
+        <span class="qv-footer-note">Click any highlight to read the full case study.</span>
+        <div class="qv-footer-actions">
+          <a class="modal-ext-link" href="assets/Pham-Le-Son-Marketing-Intern-CV.pdf" target="_blank" rel="noopener noreferrer">Download CV (PDF) ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Case Study Modal -->
   <div id="caseModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
-    <div class="modal-panel">
+    <div class="modal-panel case-panel" data-lenis-prevent>
       <div class="modal-head">
-        <span id="modalTag" class="project-tag"></span>
+        <span id="modalTag" class="modal-kicker"></span>
         <button id="closeModal" class="icon-btn" type="button" aria-label="Close case study">✕</button>
       </div>
       <h2 id="modalTitle" class="modal-title"></h2>
@@ -456,6 +716,18 @@
     </div>
   </div>
 
+  <!-- Fullscreen Image Lightbox -->
+  <div id="imgLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Full size image view" hidden>
+    <button id="closeLightbox" class="icon-btn lightbox-close" type="button" aria-label="Close image view">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
