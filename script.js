@@ -70,19 +70,20 @@ const CASE_STUDIES = {
     ]
   },
   motmai: {
-    tag: "UPBRAND TOP 1 AGENCY · Campaign Planning",
+    tag: "UPBRAND TOP 1 AGENCY · Campaign & Media Ops",
     title: "MV “Một Mai”: Organic Launch & Investor Pitch",
     image: "assets/projects/motmai.jpg",
     metrics: [
-      { value: "11K", label: "Organic YouTube views (7 days)" },
-      { value: "> 2x", label: "vs. artist baseline (~5K)" },
-      { value: "50M VND", label: "Investor funding secured" }
+      { value: "11K", label: "Organic views in 7 days (2.2x baseline)" },
+      { value: "50M VND", label: "Investor funding secured" },
+      { value: "20+", label: "Media & seeding channels sourced" }
     ],
     challenge:
-      "An independent music video release needed both production funding and audience growth with zero paid media budget, while previous releases averaged ~5K views.",
+      "An independent music video release needed production funding, earned media visibility, and audience growth with zero paid media budget, while previous releases averaged ~5K views.",
     execution: [
       "Researched the artist’s audience and comparable releases to build a 3-phase communication plan (pre-launch, launch, post-launch).",
-      "Contributed to the investor proposal that secured 50M VND in funding, designed the MV posters for visual consistency, and coordinated with creative and production teams on set.",
+      "Sourced 20+ TikTok entertainment and seeding channels (including Beat Network, Admicro, and Celeb Group), requested media kits and rate cards, maintained a centralized quotation tracker, and scheduled partner deliverables on a 9-week booking calendar.",
+      "Authored the investor proposal that secured 50M VND in funding, designed the key visual (KV) posters for visual consistency, and coordinated creative and production teams on set.",
       "Planned, filmed, and edited behind-the-scenes (BTS) clips to build organic anticipation ahead of release."
     ],
     outcome:
